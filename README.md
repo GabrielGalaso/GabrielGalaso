@@ -19,16 +19,28 @@
  
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original-wordmark.svg" height="60" alt="SQL logo" />
   <img width="12" />
-  <img src="https://www.nicepng.com/png/full/207-2073547_sql-server-icon-png-29-transparent-background-database.png" height="30" alt="SQL logo"  />
+  <img src="https://www.nicepng.com/png/full/207-2073547_sql-server-icon-png-29-transparent-background-database.png" height="40" alt="SQL logo"  />
   <img width="12" />
-  <img src="https://cdn-icons-png.flaticon.com/256/732/732220.png" height="30" alt="Excel logo"  />
+  <img src="https://cdn-icons-png.flaticon.com/256/732/732220.png" height="40" alt="Excel logo"  />
   <img width="12" />
-  <img src="https://img.icons8.com/?size=256&id=Ny0t2MYrJ70p&format=png" height="30" alt="PowerBI logo"  />
+  <img src="https://img.icons8.com/?size=256&id=Ny0t2MYrJ70p&format=png" height="40" alt="PowerBI logo"  />
   <img width="12" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" height="35" alt="Python logo"  />
   <img width="12" />
-  <img src="https://devicon-website.vercel.app/api/java/original.svg" height="30" alt="Java logo"  />
+  <img src="https://devicon-website.vercel.app/api/java/original.svg" height="40" alt="Java logo"  />
   <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/spring/spring-original.svg" height="40" alt="Spring logo"  />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" height="40" alt="git logo"  />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/intellij/intellij-original.svg" height="40" alt="inteliJ logo"  />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original-wordmark.svg" height="40" alt="docker logo"  />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/amazonwebservices/amazonwebservices-original.svg" height="40" alt="aws logo"  />
+  <img width="12" />
+
+
   
 </div>
 
